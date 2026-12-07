@@ -1,6 +1,6 @@
-# Hi, I'm Yanuar Putra Setiawan
+<h1 align="center">Yanuar Putra Setiawan</h1>
 
-Information Systems and Technology student, interested in backend development and cyber security.
+<h3 align="center">Information Systems and Technology student, interested in backend development and cyber security.</h3>
 
 ## About
 
